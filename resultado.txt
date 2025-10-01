@@ -1,0 +1,48 @@
+Resultados da execucao:
+Bubble Sort: 10.255000 segundos
+Quick Sort: 5.892000 segundos
+Merge Sort: 6.920000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
+
+
+Resultados da execucao:
+Bubble Sort: 9.201000 segundos
+Quick Sort: 3.485000 segundos
+Merge Sort: 7.171000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
+
+Resultados da execucao:
+Bubble Sort: 6.635000 segundos
+Quick Sort: 4.926000 segundos
+Merge Sort: 7.051000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
+
+Resultados da execucao:
+Bubble Sort: 11.630000 segundos
+Quick Sort: 4.126000 segundos
+Merge Sort: 7.266000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
+
+Resultados da execucao:
+Bubble Sort: 13.542000 segundos
+Quick Sort: 3.435000 segundos
+Merge Sort: 6.716000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
+
+Resultados da execucao:
+Bubble Sort: 15.190000 segundos
+Quick Sort: 7.997000 segundos
+Merge Sort: 11.410000 segundos
+Quick Sort foi o mais rapido.
+
+--------------------------------
